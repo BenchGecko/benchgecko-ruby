@@ -5,7 +5,7 @@
 # https://benchgecko.ai
 
 module BenchGecko
-  VERSION = "0.1.0"
+  VERSION = "0.1.1"
 
   # Represents an AI model with its benchmark scores, pricing, and metadata.
   class Model
