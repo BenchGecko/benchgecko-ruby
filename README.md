@@ -1,8 +1,16 @@
 # BenchGecko for Ruby
 
-**The CoinGecko for AI.** Ruby client for accessing AI model benchmarks, comparing language models, estimating inference costs, and discovering AI agents.
+**The data layer of the AI economy.** Official Ruby SDK for querying thousands of AI models with cross-provider pricing and daily price history, company valuations, funding timelines, revenue estimates, benchmark scores, agent leaderboards, and a live changelog of every price drop, every launch, every deprecation.
 
-BenchGecko tracks 300+ AI models across 50+ providers with real benchmark scores, latency metrics, and transparent pricing. This gem gives you structured access to that data directly in your Ruby applications -- no API key required for the built-in catalog.
+If it moved in AI today, it's already on BenchGecko.
+
+## What's Tracked
+
+- **Models.** Thousands of AI models with cross-provider pricing and daily price history.
+- **Companies.** Hundreds of AI companies with valuations, funding timelines, and revenue estimates.
+- **Benchmarks.** Reasoning, coding, math, instruction following, safety, multimodal, multilingual, long context.
+- **Agents.** Developer adoption signals and agent leaderboards.
+- **Changelog.** Every price drop, every launch, every deprecation, as it happens.
 
 ## Installation
 
@@ -105,15 +113,16 @@ puts model.cost_per_million  #=> 0.685
 
 ## Use Cases
 
-- **Model selection pipelines** -- programmatically pick the cheapest model that meets your quality bar
-- **Cost monitoring** -- estimate monthly spend across different model configurations
-- **Benchmark dashboards** -- pull structured scores into internal reporting tools
-- **Agent evaluation** -- compare AI agents across capability dimensions
+- **Model selection pipelines.** Programmatically pick the cheapest model that meets your quality bar.
+- **Cost monitoring.** Estimate monthly spend across different model configurations.
+- **Benchmark dashboards.** Pull structured scores into internal reporting tools.
+- **Agent evaluation.** Compare AI agents across capability dimensions.
+- **Pricing intelligence.** Track every price drop and launch through the live changelog.
 
 ## Resources
 
-- [BenchGecko](https://benchgecko.ai) -- Full platform with interactive comparisons
-- [Source Code](https://github.com/BenchGecko/benchgecko-ruby) -- Contributions welcome
+- [BenchGecko](https://benchgecko.ai). The data layer of the AI economy.
+- [Source Code](https://github.com/BenchGecko/benchgecko-ruby). Contributions welcome.
 
 ## License
 

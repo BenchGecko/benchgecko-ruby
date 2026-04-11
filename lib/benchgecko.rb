@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-# BenchGecko - The CoinGecko for AI
-# Data platform for AI model benchmarks, pricing, and agent comparison
+# BenchGecko - The data layer of the AI economy.
+# Every model. Every agent. Everything AI. Tracked.
 # https://benchgecko.ai
 
 module BenchGecko
-  VERSION = "0.1.1"
+  VERSION = "0.2.0"
 
   # Represents an AI model with its benchmark scores, pricing, and metadata.
   class Model

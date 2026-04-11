@@ -1,11 +1,11 @@
 Gem::Specification.new do |spec|
   spec.name          = "benchgecko"
-  spec.version       = "0.1.1"
+  spec.version       = "0.2.0"
   spec.authors       = ["BenchGecko"]
   spec.email         = ["hello@benchgecko.ai"]
 
-  spec.summary       = "Ruby client for BenchGecko - the data platform for AI model benchmarks, pricing, and agent comparison."
-  spec.description   = "BenchGecko is the CoinGecko for AI. This gem provides a Ruby interface for accessing AI model benchmarks, comparing language models, estimating inference costs, and discovering AI agents. Query structured data on 300+ models across 50+ providers with real benchmark scores, latency metrics, and transparent pricing."
+  spec.summary       = "The data layer of the AI economy. Every model. Every agent. Everything AI. Tracked."
+  spec.description   = "Official Ruby SDK for BenchGecko, the data layer of the AI economy. Query thousands of AI models with cross-provider pricing and daily price history. Track company valuations, funding timelines, and revenue estimates. Pull benchmark scores, agent leaderboards, and a live changelog of every price drop, every launch, every deprecation. If it moved in AI today, it's already on BenchGecko."
   spec.homepage      = "https://benchgecko.ai"
   spec.license       = "MIT"
 
